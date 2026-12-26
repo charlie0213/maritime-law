@@ -221,6 +221,7 @@ mark.has::after{content:"記";font-size:11px;vertical-align:super;color:var(--ma
 textarea.fld{min-height:96px;line-height:1.7;display:block;resize:vertical}textarea.tall{min-height:220px}
 .ab{background:var(--shoal);border-radius:4px;padding:16px}
 .aa2>*+*{margin-top:.5em}
+.kpt>b,.fa>b{display:block;color:var(--mag);font-size:.95em}.kpt>*+*,.fa>*+*{margin-top:.45em}.kpt{font-weight:500}.fa{margin-top:14px!important;padding-top:12px;border-top:1px solid var(--shoal2)}
 .bs,.gr{margin-top:14px;padding-top:12px;border-top:1px solid var(--shoal2);font-size:.95em}.bs>b,.gr>b{color:var(--ink2);font-size:.95em}.bs .lwbox{margin-top:4px!important}.bs p{margin-top:4px}
 .ab .lw{background:var(--bg)}
 .gr ul{margin-top:2px}
